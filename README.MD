@@ -85,6 +85,7 @@ int main()
     return 0;
 }
 ```
+![Example Window](readme-assets/example-window.png)
 
 ## Repository
 This repository uses the [premake5](https://premake.github.io/) build system. Run `generate-vs2022.bat` to generate a Visual Studio 2022 solution.
